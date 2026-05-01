@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Stopwatch</title>
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts for modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Using Inter for UI elements and Roboto Mono for the timer display -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="stopwatch-container">
+        <!-- Timer Display Section -->
+        <div class="display">
+            <!-- The ID 'display' is used by JavaScript to update the time -->
+            <span class="time" id="display">00:00:00</span>
+        </div>
+
+        <!-- Timer Controls Section -->
+        <div class="controls">
+            <!-- Buttons for interacting with the stopwatch -->
+            <button class="btn btn-primary" id="startBtn">Start</button>
+            <button class="btn btn-secondary" id="pauseBtn">Pause</button>
+            <button class="btn btn-accent" id="lapBtn">Lap</button>
+            <button class="btn btn-danger" id="resetBtn">Reset</button>
+        </div>
+
+        <!-- Laps History Section -->
+        <div class="laps-container">
+            <h3>Laps History</h3>
+            <!-- The ID 'lapsList' is used by JavaScript to inject new lap records -->
+            <ul class="laps-list" id="lapsList">
+                <!-- Lap items will be injected here dynamically by script.js -->
+            </ul>
+        </div>
+    </main>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
